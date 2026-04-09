@@ -15,6 +15,6 @@
 - `densenet.ipynb`: The core notebook containing the DenseNet model architecture, training loops, evaluation mechanisms, and configuration settings.
 
 ### How to use
-1. Clone the repository: `git clone <your-repository-url>`
+1. Clone the repository: `git clone (https://github.com/Vicky-cmd-run/Expr_AI.git)`
 2. Ensure you have Python 3 and `tensorflow` installed. A GPU environment (such as Google Colab or a local machine with CUDA setup) is highly recommended.
 3. Open `densenet.ipynb` to view the implementation setup and run the model.
